@@ -1,0 +1,12 @@
+{
+  "name": "Dayflow Daily Planner",
+  "short_name": "Dayflow",
+  "description": "A calm space to plan your day and track your progress.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ef",
+  "theme_color": "#20221f",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
